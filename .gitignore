@@ -1,0 +1,16 @@
+# build output
+/vless-admin/vless-admin
+/vless-admin/vless-admin.exe
+*.test
+
+# local runtime files
+vless-admin.json
+*.log
+*.pid
+*.bak
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
